@@ -1,0 +1,15 @@
+### German Weekly Newspaper 
+- https://www.zeit.de/amp/digital/internet/2020-03/hackathon-wirvsvirus-bundesregierung-gewinnerprojekte-ideen-umsetzung 
+
+### Computer Magazine 
+- https://www.computerwoche.de/a/hackathon-gegen-die-coronavirus-krise,3548708
+
+### Podcast 
+- https://deutschlandnachcorona.podigee.io/4-smallbusinesshero 
+
+### Youtube 
+- Pitch video: https://www.youtube.com/watch?v=umg0Hjc02SM 
+- Claudia live: https://youtu.be/F8Cd8Yiy2j4?t=6720
+
+### Devpost 
+- https://devpost.com/software/16_lokaleunternehmen_1605_smallbusinesshero 
