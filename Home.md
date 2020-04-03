@@ -1,4 +1,4 @@
-# Small Business Hero 
+# Small Business Hero Wiki
 
 ### How to find Content
 
