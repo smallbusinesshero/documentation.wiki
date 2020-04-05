@@ -18,7 +18,7 @@
 
 * _Does SBH provide a delivery service?_
 
-    Not yet. Alternatives to personal delivery are mail and pick-up in person, as long as precautionary measures are taken. We are looking into cooperations with delivery networks. 
+    Not yet. Consider delivering in person to customers in your neighbourhood. Alternatives are mail and pick-up by the customers, as long as precautionary measures are taken. We are looking into cooperations with delivery networks. 
 
 * _Which precautionary measures do I have to provide in order to let my customers pick up their purchases?_
 
