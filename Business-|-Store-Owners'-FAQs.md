@@ -1,4 +1,4 @@
-# FAQs (DRAFT, English, based on Konsti's List) 
+# English FAQs (DRAFT)
 
 * _Are there any prerequisites for me to get a profile on SBH?_
 
