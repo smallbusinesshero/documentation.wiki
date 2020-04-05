@@ -1,6 +1,6 @@
 # FAQs (DRAFT, English, based on Konsti's List) 
 
-* _Which stores can register?_
+* _Are there any prerequisites for me to get a profile on SBH?_
 
     We want to support particularly small businesses, have the least resources and technical knowledge. This means stores preferably with 1-5 employees, up to 10 employees. 
 
@@ -10,7 +10,7 @@
 
 * _How can I update or delete my profile or my products?_
 
-    For changes or deletions, please write us an email to partner@smallbusinesshero.de 
+    For changes or deletions, please write an email to partner@smallbusinesshero.de (please use the same email address you used for signing up). 
 
 * _How will my customers receive my products?_
 
