@@ -1,6 +1,9 @@
 ### German Weekly Newspaper 
 - https://www.zeit.de/amp/digital/internet/2020-03/hackathon-wirvsvirus-bundesregierung-gewinnerprojekte-ideen-umsetzung 
 
+### Lifestyle Magazine 
+- https://mitvergnuegen.com/2020/ideen-jetzt-helfen-berlin/ 
+
 ### Computer Magazine 
 - https://www.computerwoche.de/a/hackathon-gegen-die-coronavirus-krise,3548708
 
