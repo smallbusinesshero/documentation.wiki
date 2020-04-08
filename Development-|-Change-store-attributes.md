@@ -7,7 +7,7 @@ Impex: Endpoint `Types`, Command `Create`
 
 Payload (See https://docs.commercetools.com/http-api-projects-types#typedraft):
 
-```json
+```jsonc
 {
     "key": "channel-neighborhoods",
     "name": {
@@ -24,7 +24,7 @@ Payload (See https://docs.commercetools.com/http-api-projects-types#typedraft):
 ```
 
 Example field definitions
-```json
+```jsonc
 [{
     "type": {
         "name": "Set",
