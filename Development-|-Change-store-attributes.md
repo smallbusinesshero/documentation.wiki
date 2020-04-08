@@ -59,7 +59,7 @@ Impex: Endpoint `Types`, Command `Update`, Ressource ID (Get by querying previou
 
 Payload (See https://docs.commercetools.com/http-api-projects-types#typedraft):
 
-```json
+```jsonc
 {
     "version": 6, // must match latest version. query channel
     "actions": [
