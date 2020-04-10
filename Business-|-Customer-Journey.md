@@ -1,4 +1,4 @@
-### Starting Position for Customer Journey: Ideal Experience
+### Ideal version of Customer Journey
 see process also in a normal Google Sheet: [Link: Process In google Sheet](https://docs.google.com/document/d/16bcHw-49olnK6hFAGKtCA7Kv7qpPTGYrJFCOruAs_Zs/edit)
 
 
