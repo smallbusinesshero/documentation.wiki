@@ -29,7 +29,7 @@
 - The new design will go live earlier, no dependencies, no blockers. We can get feedback on the design right away, we can start to improve on it while backend is still working on the login functionality. 
 - No additional effort for UX/UI. We just leave the page out where we ask for the password (we can still explain, that we are planning so set up a login functionality later). 
 - No additional effort for frontend. We need that whole registration form anyway, we will keep it. 
-- No additional effort to send out emails with a request to choose a password, once we are ready with the login functionality. We anyway have a bunch of stores already which will need to choose a new password and we'll have to implement a reset functionality anyway. 
+- No additional effort to send out emails with a request to choose a password, once we are ready with the login functionality. We anyway have have to notify about the new functionality. Also, we have a bunch of stores already which will need to choose a new password and we will have to implement a reset functionality anyway. 
 - No additional effort for users. They only choose their password once. 
 - No confusion for users. Now it's just a registration form. Later, once we are ready, they pick a password and can use it right away to make changes. 
 
