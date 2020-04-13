@@ -18,7 +18,7 @@
 
 # Option 2: Password Later
 ### Description 
-- Store owners will only give us their email address, along with all other contact and profile data. They will not be asked to provide a password. 
+- When filling in their registration form, store owners will only give us their email address, along with all other contact and profile data. They will not be asked to provide a password. 
 - Once we are ready with the sign-in functionality, they will receive an email with a link: They will be directed to a page where they can choose their password for the first time. This is the same page we would use for password resets (so no additional effort). 
 
 ### Pros 
