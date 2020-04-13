@@ -3,7 +3,7 @@
 - Store owners need to choose a password at the end of their registration process. 
 - There will be a text explaining to them, that they cannot use the password yet, that we are currently working on setting up a login functionality. 
 - There will be no way of using or resetting the password until then. 
-- Once we have implemented the log-in functionality (including a password-reset), we will send them an email to inform them that they can now log-in to change their data. 
+- Once we have implemented the log-in functionality, we will send them an email to inform them that they can now log-in to change their data. 
 
 ### Pros
 - New users won't have to get an automated password **(?)** to, later on, have to change it for a new password. They will be notified at the end of the registration form that we are currently working on giving them access to their data. Once there is a login access implemented, they will be notified via e-mail that they can now log in. Old users will have to be notified in order to register their account - and this will have to be connected to their existing data in the background. 
