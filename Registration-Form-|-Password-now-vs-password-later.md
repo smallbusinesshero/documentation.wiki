@@ -11,7 +11,7 @@
 **(?)** Comment by Claudia: Maybe this was a misunderstanding. In Option 2, they will not get an automated password, especially not right after signing up. Please see the description below. We will have to notify old users anyway, whatever we do. 
 
 ### Cons 
-- It will block us massively. 
+- It will block us. 
   - It requires planning and discussions about how we do this exactly (including coordination between frontend and backend). All this will take time, especially with a reduced number of developers and the remote situation. 
   - We will have to decide how complex the passwords should be. 
   - We will need to involve UX/UI again to include feedback to the user, why they are not allowed to use 'Hasi123' as a password. 
