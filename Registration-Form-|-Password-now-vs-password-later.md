@@ -15,9 +15,7 @@
   - It requires planning and discussions about how we do this exactly (including coordination between frontend and backend). All this will take time, especially with a reduced number of developers and the remote situation. 
   - We will have to decide how complex the passwords should be. 
   - We will need to involve UX/UI again to include feedback to the user, why they are not allowed to use 'Hasi123' as a password. 
-  - We will have to integrate the commerce tools user management functionality in the backend already and make sure it's all secure and reachable through the backend - before we can go live with the new design. We need this in order to securely store the passwords. 
-  - We should prepare permissions management while we are at it (the connection between stores and users, so users will only be permitted to access their own data), which adds complexity. 
-  - It also requires higher quality assurance than the simple fire-and-forget registration form would need, meaning that we would have to test it extensively, which takes even more time.  
+  - Saving passwords also requires higher quality assurance than the simple fire-and-forget registration form would need, meaning that we would have to test it extensively, which takes even more time.  
 - It will confuse users, even if we try to explain. Why do they have to think of a new password now (it's effort, they might need to write it down somewhere or store it in a password safe), if they cannot even use it or reset it. It will be very different from any other webpage where they create an account and can login right away. 
 - Users might have forgotten their password by the time we are ready with the sign-in functionality. 
 - It will make it very obvious to the users that they cannot easily change the data they just entered, which might be frustrating. 
