@@ -1,5 +1,9 @@
 # English FAQs (DRAFT)
 
+* _What are the fees to get a profile on SBH?_ 
+
+   It is completely free. As one of the 20 winners of the #WeVsVirus hackathon we are getting support by the Deutsche Bundesregierung and others. In the very long term we are planning a Genossenschaftsmodell to keep the platform running and open to everyone. 
+
 * _Are there any prerequisites for me to get a profile on SBH?_
 
     We want to support particularly small businesses, have the least resources and technical knowledge. This means stores preferably with 1-5 employees, up to 10 employees. 
