@@ -17,7 +17,7 @@ https://invis.io/9BWV1ABSA8C
 * We could use b/w placeholder images for those with no pictures, but this could be misleading to shoppers 
 
 
-# No pictures:
+# Pictures not mandatory:
 Example of concept without images (ie. Icon/Typography heavy)
 https://invis.io/6HWV19Q5GJF
 
