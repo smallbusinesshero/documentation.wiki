@@ -19,7 +19,8 @@ https://invis.io/9BWV1ABSA8C
 
 # Pictures not mandatory:
 Example of concept without images (ie. Icon/Typography heavy)
-https://invis.io/6HWV19Q5GJF
+https://invis.io/6HWV19Q5GJF 
+Suggestion: We could motivate the store owners to upload images by ranking profiles with pictures higher in search results. 
 
 ## Pros:
 * We don't rely on content (images)
