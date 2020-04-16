@@ -15,8 +15,8 @@ Please include your question below (these are in no particular order for now):
 * Usual questions (age, household income, where do you live, etc.)
 
 ## Research Goals for Shoppers Survey:
-1. * How do they want to communicate with shops?
-2. * How tech-savvy are they?
+1. How do they want to communicate with shops?
+2. How tech-savvy are they?
 
 
 # Questions to Store Owners:
