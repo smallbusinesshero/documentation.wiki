@@ -42,9 +42,10 @@ find the whole journey also [with this Link](https://docs.google.com/document/d/
 
          a)**Before** Sign-In Process is established:
                     1.) only Registration via Email is possible
-                    2.) Once we are ready with the sign-in functionality, shop owners that are already registered will 
-                        receive an email with a link: They will be directed to a page where they can choose their password 
-                        for the first time. This is the same page we would use for password resets
+                    2.) Once we are ready with the sign-in functionality, shop owners that are  
+                        already registered will receive an email with a link: They will be
+                        directed to a page where they can choose their password for the first 
+                        time. This is the same page we would use for password resets
 
         b)**After** Sign-in Process was finished, the following will be integrated to the registration process:
                      1.) Choose Login Data: Password, Login-name
