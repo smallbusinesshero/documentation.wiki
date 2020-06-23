@@ -19,3 +19,9 @@
 
 ### Devpost 
 - https://devpost.com/software/16_lokaleunternehmen_1605_smallbusinesshero 
+
+### German Radio Station (live interview)
+- https://www.deutschlandfunkkultur.de/reihe-wirtschaft-nach-der-coronakrise-das-ende-des.1895.de.html?dram:article_id=475299 
+
+### Media/Linkedin Article 
+- https://medium.com/@email_13863/smallbusinesshero-f7b93ccc5b17 
